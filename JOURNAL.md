@@ -1,0 +1,5 @@
+title: "Hackpad"
+github: "Avighna-r/Hackpad"
+description: "A custom macropad built for Hack Club Fabricate!"
+created_at: "2026-12-20"
+total_time: "0h"
